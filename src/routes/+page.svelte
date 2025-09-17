@@ -27,7 +27,7 @@
         {
             id: 3,
             title: 'Ministério Público do Estado do Amapá',
-            description: 'Desenvolvedora de Software Júnior | Atual',
+            description: 'Desenvolvedora de Software Júnior | 2024 · Atual',
             detalhes: [
                 [
                     'Participo do levantamento de requisitos em reuniões técnicas e desenvolvo sistemas monolíticos principalmente com <strong class="tech-laravel">Laravel</strong> e <strong class="tech-adonisjs">AdonisJS</strong>, conduzindo sua manutenção e evolução contínua. Elaboro documentação técnica detalhada com Swagger para APIs. Também atuo com <strong class="tech-express">Express</strong> para microserviços e desenvolvo interfaces frontend utilizando <strong class="tech-nextjs">NextJS</strong>.'
@@ -37,7 +37,7 @@
         {
             id: 4,
             title: 'MSB Tecnologia',
-            description: 'Estágio em Desenvolvimento Full-Stack | Atual',
+            description: 'Estágio em Desenvolvimento Full-Stack | 2024 · Atual',
             detalhes: [
                 'Desenvolvo soluções full-stack com <strong class="tech-adonisjs">AdonisJS</strong> no backend e <strong class="tech-vuejs">VueJS</strong> no frontend, modelando bancos de dados em <strong class="tech-postgresql">PostgreSQL</strong> e participando dos processos de testes e deploy.'
             ]
@@ -48,25 +48,30 @@
         { id: 1, title: 'Laravel', description: 'Framework PHP para aplicações web robustas' },
         { id: 2, title: 'AdonisJS', description: 'Framework Node.js para backend escalável' },
         { id: 3, title: 'Express', description: 'Framework minimalista para APIs Node.js' },
-        { id: 4, title: 'React', description: 'Biblioteca JavaScript para interfaces de usuário' }
+        { id: 4, title: 'React | NextJS', description: 'Biblioteca JavaScript/Typescript para interfaces de usuário' }
     ];
 
     let projetos = [
         {
             id: 1,
-            title: 'Campus Mobile – 13ª Edição (Categoria Diversidade)',
-            description: 'Projeto "MobAcesso" – Aplicativo para mobilidade urbana acessível. Validado no evento e em fase de testes.',
-            link: 'https://github.com/helxysa/AppMobAcesso'
+            title: 'Selecionado na Acelera Startup Amapá - Ciclo 2025',
+            description: 'Projeto "Uso Rápido" – Sistema web para aluguel de ferramentas.',
+            link: 'https://acelerastartupamapa2025.avati.com.br/'
         },
         {
             id: 2,
-            title: '3º Hackathon IBRACON – 15ª Conferência Brasileira de Auditoria Independente',
-            description: 'Projeto "Audite.me" – Solução em IA para automação de relatórios de sustentabilidade (CBPS 01 e 02)',
-            link: ''
-        }
+            title: 'Selecionado na Campus Mobile – 13ª Edição (Categoria Diversidade)',
+            description: 'Projeto "MobAcesso" – Aplicativo para mobilidade urbana acessível. Validado no evento e em fase de testes.',
+            link: 'https://github.com/helxysa/AppMobAcesso'
+        },
     ];
 
     let activeSection = ''; 
+    let showModal = false;
+
+    function toggleModal() {
+        showModal = !showModal;
+    }
 
     /**
      * @param {string} id
@@ -99,10 +104,10 @@
                     <span class="name-label" style="color: #222; font-family: 'Montserrat', sans-serif; font-weight: 700;">Heloysa Gama</span>
                 </div>
                 <div class="flex flex-col items-center justify-center mt-10 mb-6">
-                    <span class="ml-2 text-black font-semibold text-2xl" style="text-decoration: underline; text-decoration-color: #8b5cf6;">Software Developer</span>
+                    <span class="ml-2 text-black font-semibold text-2xl" style="text-decoration: underline; text-decoration-color: #8b5cf6;">Desenvolvedora de Software</span>
                 </div>
                 <div class="border-l-4 border-black pl-4 text-lg mb-8 text-center text-black">
-                    Developing innovative web solutions with a focus on Laravel and NodeJS. Passionate about creating efficient and scalable applications.
+                    Atuação em desenvolvimento full stack. Experiência em aplicações eficientes e escaláveis.
                 </div>
                 <nav class="mt-10 w-full flex flex-col gap-2 items-start font-mono text-base">
                     <div class="nav-column">
@@ -136,6 +141,15 @@
                         <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <rect x="2" y="2" width="20" height="20" rx="4" fill="#8b5cf6"/>
                             <text x="7" y="17" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#fff" font-weight="bold">in</text>
+                        </svg>
+                    </a>
+                    <a href="https://www.cloudskillsboost.google/public_profiles/11ea29e3-23bb-4e13-9dcd-12af7d6ffb14/badges/17889596" target="_blank" class="contact-icon" aria-label="Google Cloud Skills Boost">
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <!-- Google "G" -->
+                            <path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/>
+                            <path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/>
+                            <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/>
+                            <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
                         </svg>
                     </a>
                     <a href="mailto:heloysagama2@gmail.com" class="contact-icon" aria-label="Email">
@@ -216,17 +230,131 @@
                         <h3 class="item-title">{item.title}</h3>
                         <p class="item-detalhes">{item.description}</p>
                         {#if item.link}
-                            <a href={item.link} target="_blank" class="item-link">GitHub do projeto</a>
+                             <a href={item.link} target="_blank" class="item-link">
+                                 {item.title.includes('Campus Mobile') ? 'GitHub do projeto' : 'Mais informações sobre a aceleradora'}
+                             </a>
                         {/if}
                     </div>
                 </div>
             {/each}
         </section>
         <footer class="right-footer">
-            <span class="footer-tech">SvelteKit · TailwindCSS · CSS</span>
+            <span class="footer-tech">Desenvolvido com | SvelteKit · TailwindCSS · CSS |</span>
         </footer>
     </div>
 </div>
+
+<!-- Botão flutuante -->
+<button class="floating-btn" on:click={toggleModal} aria-label="Máquina do Tempo">
+    <div class="clock-container">
+        <div class="clock-face">
+            <div class="clock-hand hour-hand"></div>
+            <div class="clock-hand minute-hand"></div>
+            <div class="clock-center"></div>
+        </div>
+    </div>
+</button>
+
+<!-- Modal -->
+{#if showModal}
+    <div class="modal-overlay" on:click={toggleModal}>
+        <div class="modal-content" on:click|stopPropagation>
+            <div class="modal-header">
+                <div class="modal-title">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="10"/>
+                        <polyline points="12,6 12,12 16,14"/>
+                    </svg>
+                    <h3>Evolução do Portfólio</h3>
+                </div>
+                <button class="close-btn" on:click={toggleModal}>
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+            <div class="modal-body">
+                <p>Meus portfolios ao longo dos anos:</p>
+                
+                <!-- Nota sobre portfólio atual -->
+                <div class="portfolio-note">
+                    <p class="note-disclaimer">* Os portfólios anteriores podem conter informações desatualizadas sobre experiências profissionais</p>
+                </div>
+                
+                <div class="portfolio-versions">
+                    <!-- Versão 2024 -->
+                    <div class="version-card">
+                        <div class="version-header">
+                            <span class="version-date">2024</span>
+                            <span class="version-title">Portfolio com Design mais completo</span>
+                            <a href="https://heloysa-portfolio.vercel.app/" target="_blank" class="version-link">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="m9 18 6-6-6-6"/>
+                                </svg>
+                            </a>
+                        </div>
+                        <div class="version-preview">
+                            <iframe 
+                                src="https://heloysa-portfolio.vercel.app/" 
+                                title="Portfolio 2024"
+                                loading="lazy">
+                            </iframe>
+                            <div class="preview-overlay">
+                                <a href="https://heloysa-portfolio.vercel.app/" target="_blank" class="preview-button">
+                                    Ver Completo
+                                </a>
+                            </div>
+                        </div>
+                        <div class="version-description">
+                            Desenvolvido com <strong>NextJS</strong>, <strong>TailwindCSS</strong> e <strong>Framer Motion </strong>. Design visual mais completo, a ideia aqui foi fazer algo mais divertido.
+                        </div>
+                        <div class="tech-stack">
+                            <span class="tech-nextjs">NextJS</span>
+                            <span class="tech-tailwind">TailwindCSS</span>
+                            <span class="tech-framer">Framer Motion</span>
+                            <span class="tech-vercel">Vercel</span>
+                        </div>
+                    </div>
+
+                    <!-- Versão 2022 -->
+                    <div class="version-card">
+                        <div class="version-header">
+                            <span class="version-date">2022</span>
+                            <span class="version-title">Mini Portfolio</span>
+                            <a href="https://helxysa.github.io/mini-portfolio/" target="_blank" class="version-link">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="m9 18 6-6-6-6"/>
+                                </svg>
+                            </a>
+                        </div>
+                        <div class="version-preview">
+                            <iframe 
+                                src="https://helxysa.github.io/mini-portfolio/" 
+                                title="Mini Portfolio 2022"
+                                loading="lazy">
+                            </iframe>
+                            <div class="preview-overlay">
+                                <a href="https://helxysa.github.io/mini-portfolio/" target="_blank" class="preview-button">
+                                    Ver Completo
+                                </a>
+                            </div>
+                        </div>
+                        <div class="version-description">
+                            Criado com <strong class="tech-html">HTML</strong>, <strong class="tech-css">CSS</strong> e <strong class="tech-js">JavaScript</strong> vanilla. Primeiros passos no desenvolvimento web.
+                        </div>
+                        <div class="tech-stack">
+                            <span class="tech-html">HTML</span>
+                            <span class="tech-css">CSS</span>
+                            <span class="tech-js">JavaScript</span>
+                            <span class="tech-github">GitHub Pages</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+{/if}
 
 <style>
     .right-block {
@@ -246,13 +374,13 @@
     .footer-tech {
         font-size: 0.92rem;
         font-weight: 400;
-        color: #b6b6c7;
+        color: #444458;
         opacity: 0.8;
     }
     .footer-author-left {
         font-size: 0.89rem;
         font-weight: 400;
-        color: #b6b6c7;
+        color: #444458;
         opacity: 0.7;
         margin-top: 8px;
         display: block;
@@ -651,6 +779,625 @@
         }
         .font-mono {
             font-size: 1.1rem;
+        }
+    }
+
+    /* Botão flutuante */
+    .floating-btn {
+        position: fixed;
+        bottom: 24px;
+        right: 24px;
+        width: 56px;
+        height: 56px;
+        background: linear-gradient(135deg, #8b5cf6, #7c3aed);
+        color: white;
+        border: none;
+        border-radius: 50%;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 4px 12px rgba(139, 92, 246, 0.3);
+        transition: all 0.3s ease;
+        z-index: 1000;
+        overflow: hidden;
+    }
+
+    .floating-btn:hover {
+        background: linear-gradient(135deg, #7c3aed, #6d28d9);
+        transform: scale(1.1);
+        box-shadow: 0 6px 16px rgba(139, 92, 246, 0.4);
+    }
+
+    .floating-btn:active {
+        transform: scale(0.95);
+    }
+
+    .floating-btn::before {
+        content: '';
+        position: absolute;
+        top: -2px;
+        left: -2px;
+        right: -2px;
+        bottom: -2px;
+        background: linear-gradient(45deg, #8b5cf6, #7c3aed, #6d28d9, #8b5cf6);
+        border-radius: 50%;
+        z-index: -1;
+        animation: rotate 3s linear infinite;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+    }
+
+    .floating-btn:hover::before {
+        opacity: 0.7;
+    }
+
+    @keyframes rotate {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+    }
+
+    /* Relógio animado */
+    .clock-container {
+        width: 28px;
+        height: 28px;
+        position: relative;
+    }
+
+    .clock-face {
+        width: 100%;
+        height: 100%;
+        border: 2px solid white;
+        border-radius: 50%;
+        position: relative;
+        background: rgba(255, 255, 255, 0.1);
+    }
+
+    .clock-hand {
+        position: absolute;
+        background: white;
+        border-radius: 2px;
+        transform-origin: bottom center;
+        left: 50%;
+        bottom: 50%;
+    }
+
+    .hour-hand {
+        width: 2px;
+        height: 8px;
+        margin-left: -1px;
+        animation: clockHour 43200s linear infinite;
+    }
+
+    .minute-hand {
+        width: 1px;
+        height: 10px;
+        margin-left: -0.5px;
+        animation: clockMinute 3600s linear infinite;
+    }
+
+    .clock-center {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 3px;
+        height: 3px;
+        background: white;
+        border-radius: 50%;
+        transform: translate(-50%, -50%);
+        z-index: 3;
+    }
+
+    @keyframes clockHour {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+    }
+
+    @keyframes clockMinute {
+        0% { transform: rotate(0deg); }
+        100% { transform: rotate(360deg); }
+    }
+
+    /* Efeito de pulso no botão */
+    .floating-btn::after {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        border-radius: 50%;
+        background: rgba(139, 92, 246, 0.3);
+        animation: pulse 2s ease-in-out infinite;
+        z-index: -2;
+    }
+
+    @keyframes pulse {
+        0% {
+            transform: scale(1);
+            opacity: 1;
+        }
+        50% {
+            transform: scale(1.2);
+            opacity: 0.5;
+        }
+        100% {
+            transform: scale(1.4);
+            opacity: 0;
+        }
+    }
+
+    /* Modal */
+    .modal-overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100vw;
+        height: 100vh;
+        background: rgba(0, 0, 0, 0.5);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        z-index: 2000;
+        backdrop-filter: blur(4px);
+    }
+
+    .modal-content {
+        background: white;
+        border-radius: 16px;
+        max-width: 1200px;
+        width: 95%;
+        max-height: 90vh;
+        overflow-y: auto;
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+        animation: modalSlideIn 0.3s ease-out;
+    }
+
+    @keyframes modalSlideIn {
+        from {
+            opacity: 0;
+            transform: translateY(-20px) scale(0.95);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0) scale(1);
+        }
+    }
+
+    .modal-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 24px 24px 16px 24px;
+        border-bottom: 1px solid #e5e7eb;
+    }
+
+    .modal-title {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        color: #222;
+    }
+
+    .modal-title svg {
+        color: #8b5cf6;
+    }
+
+    .modal-header h3 {
+        margin: 0;
+        font-size: 1.25rem;
+        font-weight: 600;
+        color: #222;
+        font-family: "Montserrat", sans-serif;
+    }
+
+    .close-btn {
+        background: none;
+        border: none;
+        color: #6b7280;
+        cursor: pointer;
+        padding: 8px;
+        width: 36px;
+        height: 36px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50%;
+        transition: all 0.2s ease;
+    }
+
+    .close-btn:hover {
+        background: #f3f4f6;
+        color: #374151;
+    }
+
+    .modal-body {
+        padding: 16px 24px 24px 24px;
+        font-family: "Montserrat", sans-serif;
+    }
+
+    .modal-body p {
+        margin: 0 0 16px 0;
+        color: #374151;
+        line-height: 1.6;
+    }
+
+    .timeline {
+        margin-top: 24px;
+    }
+
+    .timeline-item {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        padding: 12px 0;
+        border-left: 2px solid #e5e7eb;
+        padding-left: 16px;
+        margin-left: 8px;
+        position: relative;
+    }
+
+    .timeline-item::before {
+        content: '';
+        position: absolute;
+        left: -6px;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 10px;
+        height: 10px;
+        background: #8b5cf6;
+        border-radius: 50%;
+    }
+
+    .timeline-item:first-child::before {
+        background: #10b981;
+    }
+
+    .timeline-date {
+        font-weight: 600;
+        color: #8b5cf6;
+        min-width: 60px;
+    }
+
+    .timeline-desc {
+        color: #374151;
+        flex: 1;
+    }
+
+    /* Portfolio Note */
+    .portfolio-note {
+        margin: 16px 0 24px 0;
+        font-family: "Montserrat", sans-serif;
+    }
+
+    .portfolio-note p {
+        margin: 8px 0;
+        font-size: 0.9rem;
+        line-height: 1.5;
+        color: #374151;
+    }
+
+    .portfolio-note strong {
+        color: #8b5cf6;
+        font-weight: 600;
+    }
+
+    .note-disclaimer {
+        font-size: 0.8rem !important;
+        color: #6b7280 !important;
+        font-style: italic;
+        margin-top: 4px !important;
+    }
+
+    /* Portfolio Versions */
+    .portfolio-versions {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 32px;
+        margin-top: 24px;
+    }
+
+    .version-card {
+        border: 2px solid #e5e7eb;
+        border-radius: 12px;
+        padding: 20px;
+        transition: all 0.3s ease;
+        background: #fafafa;
+        min-height: 400px;
+    }
+
+    .version-card:hover {
+        border-color: #8b5cf6;
+        box-shadow: 0 4px 12px rgba(139, 92, 246, 0.15);
+        transform: translateY(-2px);
+    }
+
+    .version-card.current {
+        border-color: #10b981;
+        background: linear-gradient(135deg, #f0fdf4, #fafafa);
+    }
+
+    .version-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 12px;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    .version-date {
+        font-weight: 700;
+        font-size: 1.1rem;
+        color: #8b5cf6;
+        min-width: 60px;
+    }
+
+    .version-card.current .version-date {
+        color: #10b981;
+    }
+
+    .version-title {
+        font-weight: 600;
+        color: #374151;
+        flex: 1;
+    }
+
+    .version-badge {
+        font-size: 0.75rem;
+        font-weight: 600;
+        padding: 4px 8px;
+        border-radius: 12px;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+    }
+
+    .current-badge {
+        background: #10b981;
+        color: white;
+    }
+
+    .version-link {
+        color: #8b5cf6;
+        padding: 4px;
+        border-radius: 50%;
+        transition: all 0.2s ease;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .version-link:hover {
+        background: #8b5cf6;
+        color: white;
+        transform: scale(1.1);
+    }
+
+    .version-preview {
+        position: relative;
+        height: 250px;
+        border-radius: 8px;
+        overflow: hidden;
+        margin-bottom: 16px;
+        border: 1px solid #e5e7eb;
+    }
+
+    .version-preview iframe {
+        width: 100%;
+        height: 100%;
+        border: none;
+        pointer-events: none;
+        transform: scale(0.8);
+        transform-origin: top left;
+        width: 125%;
+        height: 125%;
+    }
+
+    .preview-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: rgba(0, 0, 0, 0.1);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+    }
+
+    .version-preview:hover .preview-overlay {
+        opacity: 1;
+    }
+
+    .preview-button {
+        background: #8b5cf6;
+        color: white;
+        padding: 8px 16px;
+        border-radius: 6px;
+        text-decoration: none;
+        font-weight: 500;
+        font-size: 0.9rem;
+        transition: all 0.2s ease;
+    }
+
+    .preview-button:hover {
+        background: #7c3aed;
+        transform: scale(1.05);
+    }
+
+    .current-preview {
+        background: linear-gradient(135deg, #f0f9ff, #e0f2fe);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .current-placeholder {
+        width: 80%;
+        height: 80%;
+        background: white;
+        border-radius: 6px;
+        padding: 12px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    .placeholder-content {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+        gap: 8px;
+    }
+
+    .placeholder-header {
+        height: 24px;
+        background: linear-gradient(90deg, #8b5cf6, #7c3aed);
+        border-radius: 4px;
+        margin-bottom: 8px;
+    }
+
+    .placeholder-sidebar {
+        width: 30%;
+        height: 60px;
+        background: #e5e7eb;
+        border-radius: 4px;
+        float: left;
+        margin-right: 12px;
+    }
+
+    .placeholder-main {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        padding-top: 8px;
+    }
+
+    .placeholder-text {
+        height: 12px;
+        background: #f3f4f6;
+        border-radius: 2px;
+    }
+
+    .placeholder-text.short {
+        width: 70%;
+    }
+
+    .version-description {
+        color: #6b7280;
+        font-size: 0.9rem;
+        line-height: 1.5;
+        margin-bottom: 16px;
+    }
+
+    .tech-stack {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 12px;
+    }
+
+    .tech-stack span {
+        padding: 4px 8px;
+        border-radius: 4px;
+        font-size: 0.75rem;
+        font-weight: 500;
+        border: 1px solid #e5e7eb;
+        background: #f9fafb;
+        color: #374151;
+        transition: all 0.2s ease;
+    }
+
+    .tech-nextjs:hover { color: #000; border-color: #000; }
+    .tech-tailwind:hover { color: #06b6d4; border-color: #06b6d4; }
+    .tech-framer:hover { color: #0055ff; border-color: #0055ff; }
+    .tech-vercel:hover { color: #000; border-color: #000; }
+    .tech-html:hover { color: #e34f26; border-color: #e34f26; }
+    .tech-css:hover { color: #1572b6; border-color: #1572b6; }
+    .tech-js:hover { color: #f7df1e; border-color: #f7df1e; background: #f7df1e; color: #000; }
+    .tech-github:hover { color: #333; border-color: #333; }
+
+    /* Mobile adjustments */
+    @media (max-width: 768px) {
+        .floating-btn {
+            bottom: 20px;
+            right: 20px;
+            width: 48px;
+            height: 48px;
+        }
+
+        .clock-container {
+            width: 24px;
+            height: 24px;
+        }
+
+        .hour-hand {
+            height: 6px;
+        }
+
+        .minute-hand {
+            height: 8px;
+        }
+
+        .modal-content {
+            width: 98%;
+            margin: 8px;
+            max-height: 95vh;
+        }
+
+        .portfolio-versions {
+            grid-template-columns: 1fr;
+            gap: 20px;
+        }
+
+        .version-card {
+            padding: 16px;
+            min-height: auto;
+        }
+
+        .version-preview {
+            height: 180px;
+        }
+
+        .version-header {
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 4px;
+        }
+
+        .version-badge {
+            align-self: flex-end;
+        }
+
+        .modal-header {
+            padding: 20px 20px 12px 20px;
+        }
+
+        .modal-body {
+            padding: 12px 20px 20px 20px;
+        }
+
+        .timeline-item {
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 4px;
+        }
+
+        .timeline-date {
+            min-width: auto;
+        }
+
+        .portfolio-note {
+            margin: 12px 0 20px 0;
+        }
+
+        .portfolio-note p {
+            font-size: 0.85rem;
+        }
+
+        .note-disclaimer {
+            font-size: 0.75rem !important;
         }
     }
 </style>
