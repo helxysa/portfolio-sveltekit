@@ -1,24 +1,32 @@
 <script>
-    let formacao = [
-        { id: 1, title: 'Bacharelado em Ciência da Computação', description: 'Universidade X, 2015-2019' },
-        { id: 2, title: 'Curso de Svelte', description: 'Plataforma Y, 2023' }
-    ];
-    let experiencia = [
-        { id: 1, title: 'Frontend Developer', description: 'Empresa A, 2020-2022' },
-        { id: 2, title: 'Software Engineer', description: 'Empresa B, 2022-presente' }
-    ];
-    let techstack = [
-        { id: 1, title: 'Svelte', description: 'Framework principal para projetos frontend' },
-        { id: 2, title: 'TypeScript', description: 'Tipagem estática para JavaScript' },
-        { id: 3, title: 'TailwindCSS', description: 'Estilização rápida e responsiva' }
-    ];
-    let projetos = [
-        { id: 1, title: 'Projeto 1', description: 'Descrição do projeto 1.' },
-        { id: 2, title: 'Projeto 2', description: 'Descrição do projeto 2.' },
-        { id: 3, title: 'Projeto 3', description: 'Descrição do projeto 3.' },
-        { id: 4, title: 'Projeto 4', description: 'Descrição do projeto 4.' },
-        { id: 5, title: 'Projeto 5', description: 'Descrição do projeto 5.' }
-    ];
+    import { onMount } from 'svelte';
+    import { getTranslation } from '$lib/translation.js';
+    import LanguageSwitcher from '$lib/components/LanguageSwitcher.svelte';
+
+    let currentLang = 'pt';
+    let t = getTranslation(currentLang);
+    
+    // Initialize language from localStorage or browser preference
+    onMount(() => {
+        const savedLang = localStorage.getItem('language');
+        if (savedLang) {
+            currentLang = savedLang;
+        } else {
+            // Check browser language
+            const browserLang = navigator.language.toLowerCase();
+            if (browserLang.startsWith('en')) {
+                currentLang = 'en';
+            }
+        }
+        t = getTranslation(currentLang);
+    });
+
+    function changeLanguage(newLang) {
+        currentLang = newLang;
+        localStorage.setItem('language', newLang);
+        t = getTranslation(currentLang);
+    }
+
     let activeSection = '';
     function scrollToSection(id) {
         activeSection = id;

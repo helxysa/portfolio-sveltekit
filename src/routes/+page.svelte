@@ -1,31 +1,77 @@
 <script>
     let formacao = [
-        { id: 1, title: 'Bacharelado em Ciência da Computação', description: 'Universidade X, 2015-2019' },
-        { id: 2, title: 'Curso de Svelte', description: 'Plataforma Y, 2023' }
+        {
+            id: 1,
+            title: 'Ciência da Computação @ Unifap',
+            description: 'Atual'
+        }
     ];
 
     let experiencia = [
-        { id: 1, title: 'Frontend Developer', description: 'Empresa A, 2020-2022' },
-        { id: 2, title: 'Software Engineer', description: 'Empresa B, 2022-presente' }
+        {
+            id: 1,
+            title: 'UNIFAP Digital',
+            description: 'Professora-Monitora | Maio 2022 – Maio 2024 · 2 anos 1 mês | Macapá, Amapá, Brasil · Presencial',
+            detalhes: [
+                'Ministrei aulas sobre o ecossistema JavaScript moderno, abordando desde os fundamentos com <strong class="tech-html">HTML</strong>, <strong class="tech-css">CSS</strong> e <strong class="tech-js">JavaScript</strong> puro, até a construção de aplicações web completas utilizando <strong class="tech-react">React</strong> no front-end e <strong class="tech-express">Express.js</strong> no back-end. Capacitei alunos a desenvolverem soluções web do zero até aplicações complexas, promovendo autonomia e domínio das principais tecnologias.'
+            ]
+        },
+        {
+            id: 2,
+            title: 'TEDPLAN',
+            description: 'Desenvolvedora Frontend | Julho 2023 – Julho 2024 · 1 ano',
+            detalhes: [
+                'Desenvolvi interfaces frontend para um projeto de saneamento básico com <strong class="tech-nextjs">NextJS</strong>, otimizando fluxos de usuário, aprimorando SSR e refatorando componentes para maior escalabilidade.'
+            ]
+        },
+        {
+            id: 3,
+            title: 'Ministério Público do Estado do Amapá',
+            description: 'Desenvolvedora de Software Júnior | Atual',
+            detalhes: [
+                [
+                    'Participo do levantamento de requisitos em reuniões técnicas e desenvolvo sistemas monolíticos principalmente com <strong class="tech-laravel">Laravel</strong> e <strong class="tech-adonisjs">AdonisJS</strong>, conduzindo sua manutenção e evolução contínua. Elaboro documentação técnica detalhada com Swagger para APIs. Também atuo com <strong class="tech-express">Express</strong> para microserviços e desenvolvo interfaces frontend utilizando <strong class="tech-nextjs">NextJS</strong>.'
+                ]
+            ]
+        },
+        {
+            id: 4,
+            title: 'MSB Tecnologia',
+            description: 'Estágio em Desenvolvimento Full-Stack | Atual',
+            detalhes: [
+                'Desenvolvo soluções full-stack com <strong class="tech-adonisjs">AdonisJS</strong> no backend e <strong class="tech-vuejs">VueJS</strong> no frontend, modelando bancos de dados em <strong class="tech-postgresql">PostgreSQL</strong> e participando dos processos de testes e deploy.'
+            ]
+        }
     ];
 
     let techstack = [
-        { id: 1, title: 'Svelte', description: 'Framework principal para projetos frontend' },
-        { id: 2, title: 'TypeScript', description: 'Tipagem estática para JavaScript' },
-        { id: 3, title: 'TailwindCSS', description: 'Estilização rápida e responsiva' }
+        { id: 1, title: 'Laravel', description: 'Framework PHP para aplicações web robustas' },
+        { id: 2, title: 'AdonisJS', description: 'Framework Node.js para backend escalável' },
+        { id: 3, title: 'Express', description: 'Framework minimalista para APIs Node.js' },
+        { id: 4, title: 'React', description: 'Biblioteca JavaScript para interfaces de usuário' }
     ];
 
     let projetos = [
-        { id: 1, title: 'Projeto 1', description: 'Descrição do projeto 1.' },
-        { id: 2, title: 'Projeto 2', description: 'Descrição do projeto 2.' },
-        { id: 3, title: 'Projeto 3', description: 'Descrição do projeto 3.' },
-        { id: 4, title: 'Projeto 4', description: 'Descrição do projeto 4.' },
-        { id: 5, title: 'Projeto 5', description: 'Descrição do projeto 5.' }
+        {
+            id: 1,
+            title: 'Campus Mobile – 13ª Edição (Categoria Diversidade)',
+            description: 'Projeto "MobAcesso" – Aplicativo para mobilidade urbana acessível. Validado no evento e em fase de testes.',
+            link: 'https://github.com/helxysa/AppMobAcesso'
+        },
+        {
+            id: 2,
+            title: '3º Hackathon IBRACON – 15ª Conferência Brasileira de Auditoria Independente',
+            description: 'Projeto "Audite.me" – Solução em IA para automação de relatórios de sustentabilidade (CBPS 01 e 02)',
+            link: ''
+        }
     ];
 
-    let activeSection = ''; // Nova variável para rastrear a seção ativa
+    let activeSection = ''; 
 
-    // Função para scroll suave e definir seção ativa, ajustada para focar no h2
+    /**
+     * @param {string} id
+     */
+    
     function scrollToSection(id) {
         activeSection = id;
         const el = document.querySelector(`#${id}`);
@@ -43,17 +89,17 @@
 </script>
 
 <div class="container">
-    <!-- Bloco esquerdo: estático -->
     <div class="left-block text-black rounded-xl font-mono flex flex-col justify-center h-full min-w-[380px] max-w-[480px]">
         <div class="flex flex-col justify-between h-full">
             <div class="flex flex-col gap-8 left-content">
-                <div>
-                    <span class="text-black">$</span>
-                    <span class="text-black font-bold text-3xl">whoami @ Heloysa Gama</span>
-                    <span class="text-black">&gt;</span>
+                <div class="terminal-line" style="display: flex; align-items: center; justify-content: center; gap: 0.7rem; font-size: 1.6rem; font-family: 'Montserrat', sans-serif; font-weight: 700;">
+                    <span style="color: #222;">$</span>
+                    <span class="whoami-label" style="color: #8b5cf6; font-family: 'Montserrat', sans-serif; font-weight: 700;">whoami</span>
+                    <span style="color: #222;">&gt;</span>
+                    <span class="name-label" style="color: #222; font-family: 'Montserrat', sans-serif; font-weight: 700;">Heloysa Gama</span>
                 </div>
                 <div class="flex flex-col items-center justify-center mt-10 mb-6">
-                    <span class="ml-2 text-black font-semibold text-2xl" style="text-decoration: underline; text-decoration-color: #8b5cf6;">Software Engineer</span>
+                    <span class="ml-2 text-black font-semibold text-2xl" style="text-decoration: underline; text-decoration-color: #8b5cf6;">Software Developer</span>
                 </div>
                 <div class="border-l-4 border-black pl-4 text-lg mb-8 text-center text-black">
                     Developing innovative web solutions with a focus on Laravel and NodeJS. Passionate about creating efficient and scalable applications.
@@ -61,42 +107,38 @@
                 <nav class="mt-10 w-full flex flex-col gap-2 items-start font-mono text-base">
                     <div class="nav-column">
                         <button class="nav-btn bg-transparent border-none p-0 text-black hover:underline cursor-pointer inline-flex items-center gap-1 {activeSection === 'formacao' ? 'active nav-anim' : ''}" on:click={() => scrollToSection('formacao')}>
-                            <span class="text-black">$</span>
+                            <span class="text-black">&gt; </span>
                             <span>cd formação</span>
-                            <span class="text-black">&gt;</span>
                         </button>
                         <button class="nav-btn bg-transparent border-none p-0 text-black hover:underline cursor-pointer inline-flex items-center gap-1 {activeSection === 'experiencia' ? 'active nav-anim' : ''}" on:click={() => scrollToSection('experiencia')}>
-                            <span class="text-black">$</span>
+                            <span class="text-black">&gt; </span>
                             <span>cd experiência</span>
-                            <span class="text-black">&gt;</span>
                         </button>
                         <button class="nav-btn bg-transparent border-none p-0 text-black hover:underline cursor-pointer inline-flex items-center gap-1 {activeSection === 'techstack' ? 'active nav-anim' : ''}" on:click={() => scrollToSection('techstack')}>
-                            <span class="text-black">$</span>
-                            <span>cd techstack</span>
-                            <span class="text-black">&gt;</span>
+                            <span class="text-black">&gt; </span>
+                            <span>cd tecnologias</span>
                         </button>
                         <button class="nav-btn bg-transparent border-none p-0 text-black hover:underline cursor-pointer inline-flex items-center gap-1 {activeSection === 'projetos' ? 'active nav-anim' : ''}" on:click={() => scrollToSection('projetos')}>
-                            <span class="text-black">$</span>
+                            <span class="text-black">&gt; </span>
                             <span>cd projetos</span>
-                            <span class="text-black">&gt;</span>
                         </button>
                     </div>
                 </nav>
             </div>
             <div class="flex flex-col gap-3 mt-6 w-full items-center">
                 <div class="contacts flex flex-col w-full items-center">
-                    <a href="https://github.com/seuusuario" target="_blank" class="contact-icon" aria-label="GitHub">
+                    <a href="https://github.com/helxysa" target="_blank" class="contact-icon" aria-label="GitHub">
                         <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
                             <path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.52 2.87 8.36 6.84 9.71.5.09.68-.22.68-.48 0-.24-.01-.87-.01-1.7-2.78.62-3.37-1.36-3.37-1.36-.45-1.18-1.1-1.5-1.1-1.5-.9-.63.07-.62.07-.62 1 .07 1.53 1.05 1.53 1.05.89 1.56 2.34 1.11 2.91.85.09-.66.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.07 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.3.1-2.7 0 0 .84-.28 2.75 1.05a9.18 9.18 0 0 1 2.5-.34c.85 0 1.71.11 2.5.34 1.91-1.33 2.75-1.05 2.75-1.05.55 1.4.2 2.44.1 2.7.64.72 1.03 1.64 1.03 2.76 0 3.94-2.34 4.81-4.57 5.07.36.32.68.94.68 1.9 0 1.37-.01 2.47-.01 2.81 0 .27.18.58.69.48A10.01 10.01 0 0 0 22 12.26C22 6.58 17.52 2 12 2Z"/>
                         </svg>
                     </a>
-                    <a href="https://linkedin.com/in/seuusuario" target="_blank" class="contact-icon" aria-label="LinkedIn">
+                    <a href="https://www.linkedin.com/in/heloysasz/" target="_blank" class="contact-icon" aria-label="LinkedIn">
                         <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <rect x="2" y="2" width="20" height="20" rx="4" fill="#8b5cf6"/>
                             <text x="7" y="17" font-family="Arial, Helvetica, sans-serif" font-size="11" fill="#fff" font-weight="bold">in</text>
                         </svg>
                     </a>
-                    <a href="mailto:seu@email.com" class="contact-icon" aria-label="Email">
+                    <a href="mailto:heloysagama2@gmail.com" class="contact-icon" aria-label="Email">
                         <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
                             <rect x="3" y="5" width="18" height="14" rx="2"/>
                             <polyline points="3 7 12 13 21 7"/>
@@ -108,49 +150,75 @@
         </div>
     </div>
 
-    <!-- Bloco direito: rolável, dividido em seções -->
     <div class="right-block text-black">
         <section id="formacao" class="{activeSection === 'formacao' ? 'active-section' : ''}">
             <h2 class="formacao-title">
-               <span style="text-decoration: underline;">Formação</span>
+               <span style="text-decoration: underline;">Educação</span>
             </h2>
             {#each formacao as item}
-                <div class="item">
-                    <h3>{item.title}</h3>
-                    <p>{item.description}</p>
+                <div class="item item-flex">
+                    <div class="item-main">
+                        <h3 class="item-title">{item.title}</h3>
+                    </div>
+                    <div class="item-date">{item.description}</div>
                 </div>
             {/each}
         </section>
         <section id="experiencia" class="{activeSection === 'experiencia' ? 'active-section' : ''}">
             <h2 class="experiencia-title">
-               <span style="text-decoration: underline;">Experiência</span>
+               <span style="text-decoration: underline;">Experiência Profissional</span>
             </h2>
-            {#each experiencia as item}
-                <div class="item">
-                    <h3>{item.title}</h3>
-                    <p>{item.description}</p>
-                </div>
-            {/each}
+                    {#each experiencia as item}
+                        <div class="item item-flex">
+                            <div class="item-main">
+                                <div style="display: inline-flex; align-items: baseline; gap: 0.6rem;">
+                                    <span style="color: #8b5cf6; font-weight: bold; font-size: 1.08rem; margin-bottom: 0; text-decoration: underline;">
+                                        {item.description.split('|')[0].trim()}
+                                    </span>
+                                    <h3 style="font-weight: bold; font-size: 1.08rem; color: #222; margin-bottom: 0;">
+                                        @ {item.title}
+                                    </h3>
+                                    
+                                </div>
+                                {#if item.detalhes}
+                                    <ul class="item-list">
+                                        {#each item.detalhes as detalhe}
+                                            <li>{@html detalhe}</li>
+                                        {/each}
+                                    </ul>
+                                {/if}
+                            </div>
+                            <div class="item-date">{item.description.split('|')[1] ? item.description.split('|')[1].trim() : ''}</div>
+                        </div>
+                    {/each}
         </section>
         <section id="techstack" class="{activeSection === 'techstack' ? 'active-section' : ''}">
             <h2 class="techstack-title">
-               <span style="text-decoration: underline;">Tech Stack</span>
+               <span style="text-decoration: underline;">Tecnologias</span>
             </h2>
-            {#each techstack as item}
-                <div class="item">
-                    <h3>{item.title}</h3>
-                    <p>{item.description}</p>
-                </div>
-            {/each}
+            <div class="tech-grid">
+                {#each techstack as item}
+                    <div class="item">
+                        <div class="item-main">
+                            <h3 class="item-title tech-{item.title.toLowerCase().replace(/[^a-z]/g, '')}">{item.title}</h3>
+                        </div>
+                    </div>
+                {/each}
+            </div>
         </section>
         <section id="projetos" class="{activeSection === 'projetos' ? 'active-section' : ''}">
             <h2 class="projetos-title">
                <span style="text-decoration: underline;">Projetos</span>
             </h2>
             {#each projetos as item}
-                <div class="item">
-                    <h3>{item.title}</h3>
-                    <p>{item.description}</p>
+                <div class="item item-flex">
+                    <div class="item-main">
+                        <h3 class="item-title">{item.title}</h3>
+                        <p class="item-detalhes">{item.description}</p>
+                        {#if item.link}
+                            <a href={item.link} target="_blank" class="item-link">GitHub do projeto</a>
+                        {/if}
+                    </div>
                 </div>
             {/each}
         </section>
@@ -194,12 +262,11 @@
     #formacao {
         margin-top: 48px;
     }
-    /* Oculta visualmente a barra de scroll do lado direito */
     .right-block {
-        scrollbar-width: none; /* Firefox */
+        scrollbar-width: none; 
     }
     .right-block::-webkit-scrollbar {
-        display: none; /* Chrome, Safari, Opera */
+        display: none; 
     }
     .nav-column {
         display: flex;
@@ -279,6 +346,88 @@
         border: 1px solid #e5e7eb;
         border-radius: 6px;
         font-size: 0.95rem;
+        background: #fff;
+        box-shadow: 0 1px 4px rgba(140, 120, 200, 0.04);
+    }
+    .item-flex {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 16px;
+    }
+    .item-main {
+        flex: 1;
+        min-width: 0;
+    }
+    .item-title {
+        font-size: 1.08rem;
+        font-weight: 600;
+        margin-bottom: 2px;
+        color: #222;
+        letter-spacing: 0.01em;
+    }
+
+    .tech-laravel:hover {
+        color: #dc2626;
+    }
+
+    .tech-adonisjs:hover {
+        color: #16a34a;
+    }
+
+    .tech-express:hover {
+        color: #92400e;
+    }
+
+    .tech-react:hover {
+        color: #1f2937;
+    }
+    .item-cargo {
+        font-size: 0.98rem;
+        font-weight: 500;
+        color: #8b5cf6;
+        margin-bottom: 6px;
+        display: block;
+    }
+    .item-date {
+        font-size: 0.93rem;
+        color: #6b7280;
+        font-weight: 500;
+        min-width: 120px;
+        text-align: right;
+        margin-left: 12px;
+        margin-top: 2px;
+        white-space: nowrap;
+    }
+    .item-list {
+        margin: 6px 0 0 0;
+        padding-left: 18px;
+        font-size: 0.95rem;
+        color: #444;
+    }
+    .item-detalhes {
+        font-size: 0.97rem;
+        color: #444;
+        margin-bottom: 2px;
+    }
+    .item-link {
+        color: #8b5cf6;
+        text-decoration: underline;
+        font-size: 0.95rem;
+        margin-top: 4px;
+        display: inline-block;
+    }
+
+    .tech-grid {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 16px;
+    }
+
+    .tech-grid .item {
+        margin-bottom: 0;
+        flex: 1;
+        min-width: 200px;
     }
 
     section {
@@ -423,7 +572,6 @@
         }
     }
 
-    /* Remove regras desktop, mobile é padrão */
     @media (min-width: 769px) {
         .container {
             display: flex;

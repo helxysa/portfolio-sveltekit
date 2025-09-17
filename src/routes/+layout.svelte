@@ -4,7 +4,6 @@
 	
 	let { children } = $props();
 
-	// Redireciona para /mobile se for mobile e não estiver já na rota /mobile
 	if (typeof window !== 'undefined') {
 		const isMobile = window.innerWidth <= 768;
 		const isOnMobileRoute = window.location.pathname.startsWith('/mobile');
