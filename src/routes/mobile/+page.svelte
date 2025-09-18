@@ -105,7 +105,7 @@
             {/each}
         </section>
     <section id="experiencia" class="mb-8" style="scroll-margin-top: 140px;">
-            <h2 class="text-lg font-bold text-black underline mb-3">Experiência Profissional</h2>
+            <h2 class="text-lg font-bold text-black underline mb-3">Experiência</h2>
             {#each experiencia as item}
                 <div class="bg-white/80 rounded-xl shadow-md border border-violet-100 p-5 mb-4 flex flex-col gap-3">
                     <div class="flex flex-col gap-2">

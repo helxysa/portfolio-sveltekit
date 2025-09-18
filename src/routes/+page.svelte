@@ -167,7 +167,7 @@ import '../styles/main.css';
     <div class="right-block text-black">
         <section id="formacao" class="{activeSection === 'formacao' ? 'active-section' : ''}">
             <h2 class="formacao-title">
-               <span style="text-decoration: underline;">Educação</span>
+               <span style="text-decoration: underline;">Formação</span>
             </h2>
             {#each formacao as item}
                 <div class="item item-flex">
@@ -180,7 +180,7 @@ import '../styles/main.css';
         </section>
         <section id="experiencia" class="{activeSection === 'experiencia' ? 'active-section' : ''}">
             <h2 class="experiencia-title">
-               <span style="text-decoration: underline;">Experiência Profissional</span>
+               <span style="text-decoration: underline;">Experiência</span>
             </h2>
                     {#each experiencia as item}
                         <div class="item item-flex">
