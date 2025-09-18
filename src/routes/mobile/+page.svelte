@@ -1,4 +1,9 @@
 <script>
+
+    import PortfolioModal from '$lib/PortfolioModal.svelte';
+    import { showModal, toggleModal } from '$lib/modalStore.js';
+    import { onMount } from 'svelte';
+
     let formacao = [
         {
             id: 1,
@@ -178,4 +183,3 @@
         <span class="footer-tech-mobile">SvelteKit · TailwindCSS · CSS</span>
     </footer>
 </div>
-
