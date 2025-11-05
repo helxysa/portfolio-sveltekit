@@ -31,7 +31,7 @@ import '../styles/main.css';
         {
             id: 3,
             title: 'Ministério Público do Estado do Amapá',
-            description: 'Desenvolvedora de Software Júnior | 2024 · Atual',
+            description: 'Desenvolvedora de Software | 2024 · Atual',
             detalhes: [
                 [
                     'Participo do levantamento de requisitos em reuniões técnicas e desenvolvo sistemas monolíticos principalmente com <strong class="tech-laravel">Laravel</strong> e <strong class="tech-adonisjs">AdonisJS</strong>, conduzindo sua manutenção e evolução contínua. Elaboro documentação técnica detalhada com Swagger para APIs. Também atuo com <strong class="tech-express">Express</strong> para microserviços e desenvolvo interfaces frontend utilizando <strong class="tech-nextjs">NextJS</strong>.'
@@ -41,7 +41,7 @@ import '../styles/main.css';
         {
             id: 4,
             title: 'MSB Tecnologia',
-            description: 'Estágio em Desenvolvimento Full-Stack | 2024 · Atual',
+            description: 'Desenvolvimento Full-Stack | 2024 · Atual',
             detalhes: [
                 'Desenvolvo soluções full-stack com <strong class="tech-adonisjs">AdonisJS</strong> no backend e <strong class="tech-vuejs">VueJS</strong> no frontend, modelando bancos de dados em <strong class="tech-postgresql">PostgreSQL</strong> e participando dos processos de testes e deploy.'
             ]
